@@ -1,0 +1,634 @@
+/* Genel Stiller */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+    color: #333;
+}
+
+/* Üst Navbar */
+.navbar {
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(10px);
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.nav-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 1rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 1.8rem;
+    font-weight: bold;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.nav-menu {
+    display: flex;
+    list-style: none;
+    gap: 2rem;
+}
+
+.nav-menu a {
+    text-decoration: none;
+    color: #333;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    padding: 0.5rem 1rem;
+    border-radius: 8px;
+}
+
+.nav-menu a:hover {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    transform: translateY(-2px);
+}
+
+.nav-menu a.active {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+}
+
+/* Ana İçerik */
+.main-content {
+    min-height: calc(100vh - 400px);
+}
+
+/* Hero Bölümü - Ana Sayfa */
+.hero {
+    padding: 6rem 2rem;
+    text-align: center;
+}
+
+.hero-content {
+    max-width: 800px;
+    margin: 0 auto;
+    background: rgba(255, 255, 255, 0.95);
+    padding: 4rem;
+    border-radius: 20px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.2);
+}
+
+.hero-title {
+    font-size: 3.5rem;
+    margin-bottom: 1rem;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.hero-subtitle {
+    font-size: 1.5rem;
+    color: #666;
+    margin-bottom: 2rem;
+}
+
+.hero-description p {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    color: #555;
+}
+
+/* Site Hakkında Bölümü */
+.about-site {
+    padding: 4rem 2rem;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.about-site h2 {
+    text-align: center;
+    font-size: 2.5rem;
+    color: white;
+    margin-bottom: 3rem;
+}
+
+.tech-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+}
+
+.tech-card {
+    background: rgba(255, 255, 255, 0.95);
+    padding: 2rem;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.tech-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.25);
+}
+
+.tech-icon {
+    font-size: 2rem;
+    font-weight: bold;
+    color: #667eea;
+    margin-bottom: 1rem;
+}
+
+.tech-card h3 {
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+    color: #333;
+}
+
+.tech-card p {
+    color: #666;
+    line-height: 1.6;
+}
+
+/* Sayfa Başlığı */
+.page-header {
+    text-align: center;
+    padding: 4rem 2rem 2rem;
+    color: white;
+}
+
+.page-header h1 {
+    font-size: 3rem;
+    margin-bottom: 0.5rem;
+}
+
+.page-header p {
+    font-size: 1.2rem;
+    opacity: 0.9;
+}
+
+/* Hakkımda Sayfası */
+.about-content {
+    padding: 2rem;
+}
+
+.about-grid {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 3rem;
+    margin-bottom: 4rem;
+    background: rgba(255, 255, 255, 0.95);
+    padding: 3rem;
+    border-radius: 20px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.2);
+}
+
+.about-image .image-placeholder {
+    width: 100%;
+    aspect-ratio: 1;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 1.2rem;
+    font-weight: 500;
+}
+
+.about-text h2 {
+    font-size: 2rem;
+    margin-bottom: 1.5rem;
+    color: #333;
+}
+
+.about-text p {
+    color: #666;
+    line-height: 1.8;
+    margin-bottom: 2rem;
+}
+
+.info-boxes {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem;
+}
+
+.info-box {
+    background: #f8f9fa;
+    padding: 1.5rem;
+    border-radius: 10px;
+    border-left: 4px solid #667eea;
+}
+
+.info-box h3 {
+    color: #667eea;
+    margin-bottom: 0.5rem;
+}
+
+.info-box p {
+    color: #555;
+    margin: 0.3rem 0;
+}
+
+/* Beceriler Bölümü */
+.skills-section {
+    background: rgba(255, 255, 255, 0.95);
+    padding: 3rem;
+    border-radius: 20px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.2);
+}
+
+.skills-section h2 {
+    font-size: 2rem;
+    margin-bottom: 2rem;
+    text-align: center;
+    color: #333;
+}
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+}
+
+.skill-card {
+    background: #f8f9fa;
+    padding: 2rem;
+    border-radius: 12px;
+    border-top: 4px solid #667eea;
+}
+
+.skill-card h3 {
+    color: #667eea;
+    margin-bottom: 1rem;
+    font-size: 1.3rem;
+}
+
+.skill-card ul {
+    list-style: none;
+}
+
+.skill-card li {
+    padding: 0.5rem 0;
+    color: #555;
+    border-bottom: 1px solid #e0e0e0;
+}
+.skill-card li:last-child {
+border-bottom: none;
+}
+/* Projeler Sayfası */
+.projects-section {
+padding: 2rem;
+}
+
+.projects-list {
+display: flex;
+flex-direction: column;
+gap: 3rem;
+}
+
+.project-card {
+background: rgba(255, 255, 255, 0.95);
+border-radius: 20px;
+overflow: hidden;
+box-shadow: 0 20px 60px rgba(0, 0, 0, 0.2);
+display: grid;
+grid-template-columns: 1fr 2fr;
+transition: transform 0.3s ease;
+}
+
+.project-card:hover {
+transform: translateY(-5px);
+}
+
+/* FOTOĞRAF ALANI */
+.project-image {
+display: flex;
+align-items: center;
+justify-content: center;
+overflow: hidden;
+}
+
+/* GERÇEK FOTOĞRAF */
+.project-image img {
+width: 100%;
+height: 100%;
+min-height: 300px;
+object-fit: cover;
+}
+
+/* Placeholder kullanıyorsan */
+.project-image .image-placeholder {
+width: 100%;
+height: 100%;
+min-height: 300px;
+background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+display: flex;
+align-items: center;
+justify-content: center;
+color: white;
+font-size: 1.3rem;
+font-weight: 500;
+}
+
+.project-content {
+padding: 2.5rem;
+}
+
+.project-content h2 {
+font-size: 1.8rem;
+margin-bottom: 1rem;
+color: #333;
+}
+
+.project-content p {
+color: #666;
+line-height: 1.8;
+margin-bottom: 1.5rem;
+}
+
+.project-tags {
+display: flex;
+flex-wrap: wrap;
+gap: 0.8rem;
+margin-bottom: 1.5rem;
+}
+
+.tag {
+background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+color: white;
+padding: 0.4rem 1rem;
+border-radius: 20px;
+font-size: 0.9rem;
+font-weight: 500;
+}
+
+.project-links {
+display: flex;
+gap: 1rem;
+}
+
+.btn-primary, .btn-secondary {
+padding: 0.8rem 1.5rem;
+border-radius: 8px;
+text-decoration: none;
+font-weight: 500;
+transition: all 0.3s ease;
+display: inline-block;
+}
+
+.btn-primary {
+background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+color: white;
+}
+
+.btn-primary:hover {
+transform: translateY(-2px);
+box-shadow: 0 10px 20px rgba(102, 126, 234, 0.4);
+}
+
+.btn-secondary {
+background: transparent;
+border: 2px solid #667eea;
+color: #667eea;
+}
+
+.btn-secondary:hover {
+background: #667eea;
+color: white;
+}
+
+/* İLETİŞİM */
+.contact-section {
+padding: 2rem;
+}
+
+.contact-grid {
+display: grid;
+grid-template-columns: 1fr 1fr;
+gap: 3rem;
+}
+
+.contact-info {
+background: rgba(255, 255, 255, 0.95);
+padding: 3rem;
+border-radius: 20px;
+box-shadow: 0 20px 60px rgba(0, 0, 0, 0.2);
+}
+
+.contact-info h2 {
+font-size: 2rem;
+margin-bottom: 1rem;
+color: #333;
+}
+
+.contact-info > p {
+color: #666;
+line-height: 1.8;
+margin-bottom: 2rem;
+}
+
+.contact-items {
+display: flex;
+flex-direction: column;
+gap: 1.5rem;
+margin-bottom: 2rem;
+}
+
+.contact-item {
+display: flex;
+align-items: center;
+gap: 1rem;
+padding: 1rem;
+background: #f8f9fa;
+border-radius: 10px;
+}
+
+.contact-icon {
+font-size: 2rem;
+}
+
+.contact-details h3 {
+color: #667eea;
+margin-bottom: 0.3rem;
+}
+
+.contact-details p {
+color: #555;
+}
+
+.social-media h3 {
+color: #333;
+margin-bottom: 1rem;
+}
+
+.social-buttons {
+display: flex;
+flex-wrap: wrap;
+gap: 1rem;
+}
+
+.social-btn {
+padding: 0.8rem 1.5rem;
+background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+color: white;
+text-decoration: none;
+border-radius: 8px;
+font-weight: 500;
+transition: all 0.3s ease;
+}
+
+.social-btn:hover {
+transform: translateY(-3px);
+box-shadow: 0 10px 20px rgba(102, 126, 234, 0.4);
+}
+
+/* İletişim Formu */
+.contact-form-container {
+background: rgba(255, 255, 255, 0.95);
+padding: 3rem;
+border-radius: 20px;
+box-shadow: 0 20px 60px rgba(0, 0, 0, 0.2);
+}
+.contact-form-container h2 {
+font-size: 2rem;
+margin-bottom: 2rem;
+color: #333;
+}
+.form-group {
+margin-bottom: 1.5rem;
+}
+.form-group label {
+display: block;
+margin-bottom: 0.5rem;
+color: #333;
+font-weight: 500;
+}
+.form-group input,
+.form-group textarea {
+width: 100%;
+padding: 1rem;
+border: 2px solid #e0e0e0;
+border-radius: 8px;
+font-size: 1rem;
+transition: all 0.3s ease;
+}
+.form-group input:focus,
+.form-group textarea:focus {
+outline: none;
+border-color: #667eea;
+box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+}
+.btn-submit {
+width: 100%;
+padding: 1rem;
+background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+color: white;
+border: none;
+border-radius: 8px;
+font-size: 1.1rem;
+font-weight: 600;
+cursor: pointer;
+transition: all 0.3s ease;
+}
+.btn-submit:hover {
+transform: translateY(-2px);
+box-shadow: 0 10px 30px rgba(102, 126, 234, 0.4);
+}
+/* Alt Footer */
+.footer {
+background: rgba(0, 0, 0, 0.9);
+color: white;
+padding: 3rem 2rem 1rem;
+margin-top: 4rem;
+}
+.footer-content {
+max-width: 1200px;
+margin: 0 auto;
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+gap: 2rem;
+margin-bottom: 2rem;
+}
+.footer-section h3 {
+margin-bottom: 1rem;
+color: #667eea;
+}
+.footer-section ul {
+list-style: none;
+}
+.footer-section li {
+margin-bottom: 0.5rem;
+}
+.footer-section a {
+color: rgba(255, 255, 255, 0.8);
+text-decoration: none;
+transition: color 0.3s ease;
+}
+.footer-section a:hover {
+color: #667eea;
+}
+.footer-section p {
+margin-bottom: 0.5rem;
+color: rgba(255, 255, 255, 0.8);
+}
+.social-links {
+display: flex;
+gap: 1rem;
+flex-wrap: wrap;
+}
+.social-link {
+padding: 0.5rem 1rem;
+background: rgba(102, 126, 234, 0.2);
+border-radius: 5px;
+transition: all 0.3s ease;
+}
+.social-link:hover {
+background: #667eea;
+color: white !important;
+}
+.footer-bottom {
+max-width: 1200px;
+margin: 0 auto;
+text-align: center;
+padding-top: 2rem;
+border-top: 1px solid rgba(255, 255, 255, 0.1);
+color: rgba(255, 255, 255, 0.6);
+}
+/* Responsive Tasarım */
+@media (max-width: 768px) {
+.nav-menu {
+gap: 1rem;
+}
+.hero-title {
+    font-size: 2.5rem;
+}
+
+.about-grid {
+    grid-template-columns: 1fr;
+}
+
+.project-card {
+    grid-template-columns: 1fr;
+}
+
+.contact-grid {
+    grid-template-columns: 1fr;
+}
+
+.info-boxes {
+    grid-template-columns: 1fr;
+}
+}
